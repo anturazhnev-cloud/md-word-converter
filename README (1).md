@@ -52,8 +52,8 @@
 - переносная версия: распакуйте архив в любую папку и укажите путь к `pandoc.exe` в программе.
 
 ## 3. Где взять программу и как запустить
+Скачайте архив `MdWordConverter-win-x64.zip` на [странице последнего релиза](https://github.com/anturazhnev-cloud/md-word-converter/releases/latest).
 
-Скачайте архив `MdWordConverter-win-x64.zip` в разделе **Releases** этого репозитория.
 
 ```
 MdWordConverter\
